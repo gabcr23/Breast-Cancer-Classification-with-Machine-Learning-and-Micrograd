@@ -1,5 +1,3 @@
-# Breast-Cancer-Classification-with-Machine-Learning-and-Micrograd
-
 # Breast Cancer Classification with Machine Learning and Micrograd
 
 This project explores the Wisconsin Diagnostic Breast Cancer dataset and develops a complete binary classification workflow, from exploratory data analysis and preprocessing to baseline machine-learning models and a neural network implemented from scratch with a Micrograd-style automatic differentiation system.
